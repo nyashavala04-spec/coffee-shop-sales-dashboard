@@ -12,7 +12,7 @@ st.set_page_config(
 st.title("☕ Coffee Shop Sales Dashboard")
 
 # Load Dataset
-p = "/home/disha/coffee_sales.csv/data/coffee_sales_processed.csv"
+p = "data/coffee_sales_processed.csv"
 df = pd.read_csv(p)
 
 df["transaction_date"] = pd.to_datetime(df["transaction_date"])
